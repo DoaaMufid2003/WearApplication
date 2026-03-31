@@ -7,6 +7,7 @@ package com.example.wearapplication.presentation
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -61,6 +62,9 @@ fun WearApp(greetingName: String) {
             ) { contentPadding -> // ScreenScaffold provides default padding; adjust as needed
                 TransformingLazyColumn(contentPadding = contentPadding, state = listState) {
                     item {
+                        //dOAA
+                        ListHeader(modifier = Modifier.fillMaxWidth().transformedHeight(this, transformationSpec)){}
+
                         ListHeader(
                             modifier =
                                 Modifier.fillMaxWidth().transformedHeight(this, transformationSpec),
